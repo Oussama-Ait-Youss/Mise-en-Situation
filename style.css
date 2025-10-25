@@ -157,7 +157,7 @@ header .header__login {
     display: none;
 } */
 .hero__container{
-    background: url(../Real-estate-landing-page/images/Banner\ Image.png);
+    background: url(images/Banner\ Image.png);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -393,7 +393,7 @@ h3 {
 
 
 .cta__image-wrapper{
-    background: url(../Real-estate-landing-page/images/simone-hutsch-8n9npBvQUWg-unsplash\ 1.png);
+    background: url(images/simone-hutsch-8n9npBvQUWg-unsplash\ 1.png);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
